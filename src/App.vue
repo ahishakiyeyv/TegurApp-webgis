@@ -1,14 +1,9 @@
-<<<<<<< HEAD
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import AppLayout from "./components/layout/AppLayout.vue";
 </script>
 
 <template>
-  <HelloWorld />
-=======
-<template>
-  <main class="min-h-screen">
+  <AppLayout>
     <RouterView />
-  </main>
->>>>>>> temp-branch
+  </AppLayout>
 </template>
