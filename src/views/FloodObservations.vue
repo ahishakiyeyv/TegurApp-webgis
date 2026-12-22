@@ -51,7 +51,7 @@ const comparison = [
       </div>
 
       <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-        <p class="text-sm text-slate-500">Combined detected area</p>
+        <p class="text-sm text-slate-500">Combined satellite-detected area</p>
         <p class="mt-2 text-2xl font-semibold text-slate-900">125.894 ha</p>
       </div>
 
