@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from "vue-router";
 
-import Overview from "../views/overview.vue";
+import Overview from "../views/Overview.vue";
 import FloodMap from "../views/FloodMap.vue";
 import Rainfall from "../views/Rainfall.vue";
 import AIAnalysis from "../views/AIAnalysis.vue";
